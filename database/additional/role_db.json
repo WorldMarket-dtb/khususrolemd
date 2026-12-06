@@ -45,7 +45,7 @@
     "6283193352269": "FULL_UP"
   },
   "version": 1,
-  "updatedAt": "2026-12-06T08:07:33.220Z",
+  "updatedAt": "2026-12-06T08:08:05.155Z",
   "roles_tg": {
     "1009221195": "FULL_UP",
     "1078318641": "FULL_UP",
@@ -160,7 +160,8 @@
     "7432421436": "RESSELER",
     "8135216159": "OWNER",
     "8635758868": "FULL_UP",
-    "6321028349": "RESSELER"
+    "6321028349": "RESSELER",
+    "8044848670": "RESSELER"
   },
   "roles_tg_usernames": {
     "rasukamilo": "STAFF",
